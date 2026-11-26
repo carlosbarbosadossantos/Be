@@ -1,0 +1,20 @@
+BE & DU — ÁLBUM COM FOLHAS 3D NO CELULAR
+
+Mantido o design vinho e papel da versão original, com efeito de página 3D no computador e no celular.
+As seis fotos estão incluídas, sem edições. O livro está no arquivo livro.png.
+
+TRILHA: os dois arquivos enviados já estão neste pacote.
+- trilha1.mp3 = Prelude, Over the Garden Wall
+- trilha2.mp3 = Wiege, ALNST (é o nome do segundo arquivo que você enviou).
+As faixas tocam uma depois da outra em ciclo, começando quando ela toca a capa.
+
+SUNSHINE E BEST PART continuam disponíveis por meio do player oficial do Spotify dentro do site.
+É necessário dar Play no Spotify; disponibilidade e duração dependem da plataforma.
+
+PUBLICAR NO GITHUB PAGES:
+1. Descompacte o arquivo ZIP.
+2. Na raiz do repositório, envie individualmente index.html, style.css, script.js, foto1.png a foto6.png, livro.png, trilha1.mp3 e trilha2.mp3.
+3. Em Settings > Pages selecione main e /(root).
+4. Abra o site no celular via HTTPS, toque na capa e teste a trilha.
+
+ATENÇÃO: arquivos enviados ao GitHub Pages público podem ser acessados por outras pessoas. Publique músicas apenas se tiver autorização.

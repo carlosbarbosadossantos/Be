@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#130c19">
+  <meta name="description" content="Um pequeno universo guardado em páginas. Para Be, com amor, do Du.">
+  <title>Be & Du — Entre todas as estrelas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="universe" aria-hidden="true"><div class="universe-stars"></div><div class="universe-glow"></div></div>
+  <header class="topbar">
+    <div class="monogram" aria-label="Be e Du">B<span>♡</span>D</div>
+    <div class="topbar-center">UMA HISTÓRIA ESCRITA PARA VOCÊ</div>
+    <div class="topbar-actions">
+      <button type="button" class="sound-switch" id="soundSwitch" aria-label="Ligar trilha sonora" aria-pressed="false" title="Ligar ou pausar a trilha sonora"><span id="soundSwitchGlyph" aria-hidden="true">♫</span></button>
+      <button type="button" class="quiet-button" id="helpBtn" aria-label="Como usar o álbum">Como folhear <span>↗</span></button>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="kicker"><span class="gold-line"></span> PARA MINHA BE, COM TODO O MEU AMOR <span class="gold-line"></span></div>
+    <h1 class="main-title">Entre todas as estrelas, <em>eu escolheria a sua.</em></h1>
+    <p class="subtitle">Algumas histórias merecem ser vividas. A nossa também merece ser guardada.</p>
+    <p class="sound-invite" id="soundInvite"><span aria-hidden="true">♫</span> Toque na capa para começar a nossa trilha.</p>
+
+    <div class="book-container">
+      <span class="book-ornament ornament-left" aria-hidden="true">✦</span>
+      <span class="book-ornament ornament-right" aria-hidden="true">✳</span>
+      <div class="book-wrap" id="bookWrap">
+        <div class="book-shadow" aria-hidden="true"></div>
+        <div class="book" id="book" aria-label="Álbum que vira páginas" role="region">
+          <div class="book-under book-under-left" aria-hidden="true"><span>Be & Du</span><span>♡</span></div>
+          <div class="book-under book-under-right" aria-hidden="true"><span>Algumas histórias não têm fim.</span></div>
+
+          <!-- Folha 01 / capa -->
+          <article class="sheet" data-chapter="O nosso universo">
+            <section class="paper cover front">
+              <div class="cover-outline"></div>
+              <div class="cover-mini">UM LIVRO DE MEMÓRIAS</div>
+              <svg class="cover-stars" viewBox="0 0 360 110" aria-hidden="true"><path d="M48 64L92 30L155 74L215 38L302 70" fill="none" stroke="currentColor" stroke-width=".7" stroke-dasharray="3 7" opacity=".5"/><g fill="currentColor"><circle cx="48" cy="64" r="2"/><circle cx="92" cy="30" r="3"/><circle cx="155" cy="74" r="2"/><circle cx="215" cy="38" r="3"/><circle cx="302" cy="70" r="2"/></g><path d="M179 2v20m-10-10h20m-15-7 10 14m0-14-10 14" stroke="currentColor" stroke-width="1"/></svg>
+              <div class="cover-main"><span class="cover-script">para sempre,</span><div class="cover-names">Be <span>&</span> Du</div><div class="cover-heart">♥</div><p>O tempo passa.<br>O que eu sinto só encontra<br>novas maneiras de ficar.</p><button id="beginStory" class="cover-start" type="button">Abrir nossa história <span aria-hidden="true">↗</span></button></div>
+              <div class="cover-footer"><span>FEITO À MÃO PELO SEU DU</span><span>✦</span><span>COM AMOR, EM CADA PÁGINA</span></div>
+            </section>
+            <section class="paper back cream intro-back">
+              <div class="page-border"></div><span class="overline">ANTES DE COMEÇAR</span>
+              <div class="simple-star">✷</div>
+              <h2>Você é a minha<br><em>melhor coincidência.</em></h2>
+              <p>Entre tantos caminhos, lugares e tempos possíveis, a vida deixou que os nossos se encontrassem.</p>
+              <span class="signature">com carinho, Du.</span>
+            </section>
+          </article>
+
+          <!-- Folha 02 / convite -->
+          <article class="sheet" data-chapter="O começo">
+            <section class="paper front cream first-letter">
+              <div class="page-number">01 <span>/ O COMEÇO</span></div>
+              <div class="opening-illustration">✧ <span>♡</span> ✧</div>
+              <h2>Minha Be,<br><em>eu fiz isso para você.</em></h2>
+              <p>Eu queria te dar algo que pudesse ser aberto nos dias felizes, mas também naqueles em que o mundo parece um pouco pesado.</p>
+              <p>Algo que dissesse, sem pressa: <strong>eu continuo escolhendo você.</strong></p>
+              <div class="short-line"></div>
+              <p class="tiny-poem">Esta não é só uma coleção de fotos.<br>É um pedacinho do que eu sinto.</p>
+              <div class="page-footer">DU PARA BE <span>01</span></div>
+            </section>
+            <section class="paper back dark-page galaxy-back"><span class="overline light">CAPÍTULO UM</span><div class="star-medallion">✦</div><h2>Foi o acaso?<br><em>Ou foi o universo?</em></h2><p>Não sei explicar como o mundo inteiro se organizou para colocar você na minha vida. Só sei o quanto sou grato por isso.</p><span class="back-sign">B ✦ D</span></section>
+          </article>
+
+          <!-- Folha 03 / primeira fotografia -->
+          <article class="sheet" data-chapter="Quando nos encontramos">
+            <section class="paper front cream photo-chapter">
+              <div class="page-number">02 <span>/ QUANDO NOS ENCONTRAMOS</span></div>
+              <h2>O mundo ficou<br><em>um pouco mais bonito.</em></h2>
+              <button class="photo-button solo-photo" type="button" data-photo="foto1.png" aria-label="Ampliar nossa primeira lembrança"><span class="photo-mat"><img src="foto1.png" alt="Fotografia original de Be e Du juntos" draggable="false"><span class="photo-fallback">Nossa primeira lembrança ♡</span></span><span class="hand-caption">A gente, do nosso jeitinho ♡</span></button>
+              <p class="photo-note">Eu não sabia quantas memórias caberiam entre nós. Ainda bem que a história estava só começando.</p>
+              <div class="page-footer">NOSSAS MEMÓRIAS <span>02</span></div>
+            </section>
+            <section class="paper back blush text-back"><span class="overline">TUDO COMEÇA EM ALGUM LUGAR</span><div class="oversized-quote">“</div><h2>Às vezes, a vida muda<br>sem fazer barulho.</h2><p>Ela só coloca alguém no nosso caminho e, de repente, todos os próximos dias passam a ter um novo significado.</p><div class="back-doodle">♡</div></section>
+          </article>
+
+          <!-- Folha 04 / fotos 2 e 3 -->
+          <article class="sheet" data-chapter="Os dias que viraram nossos">
+            <section class="paper front cream photo-chapter pair-chapter">
+              <div class="page-number">03 <span>/ NOSSOS DIAS</span></div>
+              <h2>Depois, vieram<br><em>os nossos dias.</em></h2>
+              <div class="two-photos">
+                <button class="photo-button smaller-photo tilt-a" type="button" data-photo="foto2.png" aria-label="Ampliar segunda fotografia"><span class="photo-mat"><img src="foto2.png" alt="Segunda fotografia original de Be e Du" draggable="false"><span class="photo-fallback">Nossa história<br>continua aqui ♡</span></span><span class="hand-caption">só nós dois</span></button>
+                <button class="photo-button smaller-photo tilt-b" type="button" data-photo="foto3.png" aria-label="Ampliar terceira fotografia"><span class="photo-mat"><img src="foto3.png" alt="Terceira fotografia original de Be e Du" draggable="false"><span class="photo-fallback">Uma lembrança<br>para guardar ♡</span></span><span class="hand-caption">mais um momento</span></button>
+              </div>
+              <p class="photo-note">A gente descobriu que o amor também mora nas caretas, nas risadas e nas coisas que só a gente entende.</p>
+              <div class="page-footer">NOSSAS MEMÓRIAS <span>03</span></div>
+            </section>
+            <section class="paper back cream text-back"><span class="overline">PEQUENAS COISAS, GRANDES LEMBRANÇAS</span><div class="mini-timeline"><div><span>01</span><p>O primeiro frio na barriga.</p></div><div><span>02</span><p>Os dias que a gente não queria que acabassem.</p></div><div><span>03</span><p>As brincadeiras que só nós entendemos.</p></div><div><span>04</span><p>A vontade de ter sempre um próximo encontro.</p></div></div><div class="back-doodle">✧</div></section>
+          </article>
+
+          <!-- Folha 05 / foto 4 -->
+          <article class="sheet" data-chapter="Até os dias simples">
+            <section class="paper front cream photo-chapter">
+              <div class="page-number">04 <span>/ NOSSAS ROTINAS</span></div><h2>O extraordinário<br><em>dos dias comuns.</em></h2>
+              <button class="photo-button wide-photo" type="button" data-photo="foto4.png" aria-label="Ampliar quarta fotografia"><span class="photo-mat"><img src="foto4.png" alt="Quarta fotografia original de Be e Du" draggable="false"><span class="photo-fallback">Até o dia mais simples<br>fica bonito com você ♡</span></span><span class="hand-caption">com você, qualquer lugar</span></button>
+              <p class="photo-note">Eu quero conhecer o mundo com você. Mas quero também a felicidade de não fazer nada, desde que seja ao seu lado.</p><div class="page-footer">NOSSAS MEMÓRIAS <span>04</span></div>
+            </section>
+            <section class="paper back rose-page"><span class="overline">A NOSSA ROSA</span><svg class="rose-drawing" viewBox="0 0 180 270" aria-hidden="true"><path d="M93 99C75 71 92 48 113 42c18 8 19 19 12 31 24-7 35 17 25 37-9 16-32 21-45 13-17 17-43 6-45-18-2-14 14-29 33-24 M96 89c5-17 23-18 28-8M90 97c7 7 17 10 27 2 M106 126C99 170 101 207 81 257M103 182c-15-29-36-30-47-19 6 25 25 31 42 33M101 202c20-28 40-29 53-18-10 24-34 26-58 28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg><h2>Você é<br><em>a minha rosa.</em></h2><p>O carinho que a gente escolhe cultivar transforma até as estações mais difíceis.</p></section>
+          </article>
+
+          <!-- Folha 06 / fotos 5 e 6 -->
+          <article class="sheet" data-chapter="Crescendo juntos">
+            <section class="paper front cream photo-chapter pair-chapter">
+              <div class="page-number">05 <span>/ CRESCENDO JUNTOS</span></div><h2>Orgulho de nós.<br><em>E de quem você é.</em></h2>
+              <div class="two-photos">
+                <button class="photo-button smaller-photo tilt-b" type="button" data-photo="foto5.png" aria-label="Ampliar quinta fotografia"><span class="photo-mat"><img src="foto5.png" alt="Quinta fotografia original de Be e Du" draggable="false"><span class="photo-fallback">O orgulho de<br>caminhar juntos ♡</span></span><span class="hand-caption">nossas conquistas</span></button>
+                <button class="photo-button smaller-photo tilt-a" type="button" data-photo="foto6.png" aria-label="Ampliar sexta fotografia"><span class="photo-mat"><img src="foto6.png" alt="Sexta fotografia original de Be e Du" draggable="false"><span class="photo-fallback">Um dia para<br>lembrar sempre ♡</span></span><span class="hand-caption">lado a lado</span></button>
+              </div>
+              <p class="photo-note">Cada passo seu me faz querer construir coisas ainda mais bonitas com você.</p><div class="page-footer">NOSSAS MEMÓRIAS <span>05</span></div>
+            </section>
+            <section class="paper back dark-page galaxy-back"><span class="overline light">OLHANDO PARA FRENTE</span><div class="star-medallion">✦</div><h2>Eu quero fazer<br><em>parte da sua história.</em></h2><p>Não só dos capítulos inesquecíveis. Quero estar nas páginas amassadas, nos dias de chuva e nas manhãs mais simples.</p><span class="back-sign">POR TODAS AS ESTAÇÕES</span></section>
+          </article>
+
+          <!-- Folha 07 / livro do Du -->
+          <article class="sheet" data-chapter="O livro que escrevi">
+            <section class="paper front cream book-chapter">
+              <div class="page-number">06 <span>/ QUANDO O AMOR VIROU PALAVRA</span></div>
+              <h2>Um dia, eu tentei<br><em>escrever você.</em></h2>
+              <button type="button" class="photo-button own-book-image" data-photo="livro.png" aria-label="Ampliar imagem do livro que Du criou"><span class="photo-mat"><img src="livro.png" alt="Imagem do livro escrito por Du, preservada como foi enviada" draggable="false"></span></button>
+              <p class="photo-note">Esse livro nasceu da vontade de transformar em palavras o que eu encontro em você.</p>
+              <div class="page-footer">ESCRITO PELO SEU DU <span>06</span></div>
+            </section>
+            <section class="paper back blue-book"><span class="overline light">FEITO POR MIM, PARA VOCÊ</span><h2>Seus olhos<br><em>na minha visão.</em></h2><div class="book-quote-mark">“</div><p>Existem sentimentos que a gente não consegue colocar inteiros em um livro. Mas isso nunca me impediu de tentar.</p><span class="signature">seu Du ♡</span></section>
+          </article>
+
+          <!-- Folha 08 / tempo -->
+          <article class="sheet" data-chapter="Um amor que cresce">
+            <section class="paper front cream grow-page">
+              <div class="page-number">07 <span>/ AS ESTAÇÕES DO AMOR</span></div>
+              <h2>O tempo mudou.<br><em>Meu amor também.</em></h2>
+              <div class="chapter-steps"><div><span>ANTES</span><p>Eu queria encontrar você no fim do dia.</p></div><div><span>HOJE</span><p>Eu quero dividir com você os dias inteiros.</p></div><div><span>AMANHÃ</span><p>Quero fazer parte da sua história, mesmo nas páginas que ainda nem existem.</p></div></div>
+              <p class="grow-bottom">Meu amor não ficou no começo. Ele continua aprendendo a florescer.</p><div class="page-footer">CADA DIA MAIS <span>07</span></div>
+            </section>
+            <section class="paper back song-page sunshine"><span class="overline light">UMA MÚSICA SÓ NOSSA</span><div class="vinyl"><div class="vinyl-label">B <span>♡</span> D</div></div><h2>Sunshine</h2><p>Delacruz</p><p class="song-quote">Algumas lembranças parecem guardar a luz de um dia bonito. Essa aqui tem a sua.</p><button type="button" class="song-play" data-special="sunshine" aria-label="Tocar Sunshine do Delacruz">▶ &nbsp; Ouvir no Spotify</button><span class="song-ambient">Abra o player do Spotify. A trilha de fundo pausa enquanto você ouve.</span></section>
+          </article>
+
+          <!-- Folha 09 / futuro -->
+          <article class="sheet" data-chapter="Nosso amanhã">
+            <section class="paper front cream tomorrow-page"><div class="page-number">08 <span>/ NOSSO AMANHÃ</span></div><div class="tomorrow-stars">✧ &nbsp; ✦ &nbsp; ✧</div><h2>Sonho com uma vida<br><em>inteira ao seu lado.</em></h2><div class="home-drawing"><svg viewBox="0 0 300 180" aria-hidden="true"><path d="M45 85 150 18 256 85M68 78v80h164V78M126 158v-62h48v62M85 102h28v28H85zM189 102h28v28h-28zM149 45v18M139 54h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 160h268" stroke="currentColor" stroke-width="1" stroke-dasharray="3 7"/></svg></div><p>Uma casa com a nossa bagunça, fotografias espalhadas, músicas tocando e o conforto de simplesmente estar juntos.</p><p class="tomorrow-small">Seja onde for. Contanto que seja com você.</p><div class="page-footer">O QUE AINDA VAMOS VIVER <span>08</span></div></section>
+            <section class="paper back song-page best-part"><span class="overline light">A NOSSA CANÇÃO ESPECIAL</span><div class="vinyl"><div class="vinyl-label">B <span>♡</span> D</div></div><h2>Best Part</h2><p>Daniel Caesar &amp; H.E.R.</p><p class="song-quote">Um abraço demorado tem o mesmo efeito que essa música: faz o mundo ficar mais leve.</p><button type="button" class="song-play" data-special="bestpart" aria-label="Tocar Best Part do Daniel Caesar">▶ &nbsp; Ouvir no Spotify</button><span class="song-ambient">Abra o player do Spotify. Ao voltar, nossa trilha suave continua.</span></section>
+          </article>
+
+          <!-- Folha 10 / carta principal -->
+          <article class="sheet" data-chapter="A carta que eu te escrevi">
+            <section class="paper front cream letter-chapter"><div class="page-number">09 <span>/ A CARTA QUE GUARDEI PARA VOCÊ</span></div><div class="letter-stars">✦ &nbsp; ✧ &nbsp; ✦</div><h2>Há uma coisa<br><em>que ainda preciso dizer.</em></h2><p>Eu tentei contar a nossa história em algumas páginas. Mas nenhuma delas seria suficiente sem essas palavras.</p><div class="envelope-wrapper"><button id="openLetter" class="envelope" type="button" aria-label="Abrir a carta completa para Be"><span class="envelope-flap"></span><span class="envelope-body"></span><span class="envelope-seal">♡</span></button></div><button type="button" class="primary-button" id="readLetter">Abrir minha carta <span>↗</span></button><p class="hand-caption reveal-text">Guardei o mais importante para o final.</p><div class="page-footer">COM TODO O MEU AMOR <span>09</span></div></section>
+            <section class="paper back blush text-back after-letter"><span class="overline">UMA ÚLTIMA PROMESSA</span><div class="oversized-quote">“</div><h2>Meu maior amor<br>por você <em>ainda está por vir.</em></h2><p>Porque amanhã, quando eu acordar, quero amar você um pouquinho mais do que hoje.</p><div class="back-doodle">♡</div></section>
+          </article>
+
+          <!-- Folha 11 / epílogo -->
+          <article class="sheet" data-chapter="Para sempre, seu Du">
+            <section class="paper front ending-page"><div class="ending-line">✦ &nbsp; UM POUCO DE ETERNIDADE &nbsp; ✦</div><div class="ending-small">Be,</div><h2>Uma vida inteira<br>para amar você<br><em>ainda me parece pouco.</em></h2><div class="ending-heart">♡</div><p>Quero ser o mesmo menino que leva flores, te faz sorrir e escolhe você — em todas as versões possíveis do futuro.</p><div class="ending-signature">Para sempre, seu Du.</div><button type="button" class="ending-button" id="restartBook">Recomeçar nossa história ↺</button></section>
+            <section class="paper back ending-back"><div class="end-border"></div><div class="end-star">✦</div><h2>Be <span>♡</span> Du</h2><p>em qualquer universo</p><span>∞</span></section>
+          </article>
+        </div>
+      </div>
+      <div class="mobile-flipbook" id="mobileFlipbook" aria-label="Álbum para folhear no celular"></div>
+    </div>
+    <div class="reader-controls"><button id="prevPage" class="nav-arrow" type="button" aria-label="Virar a página para trás">← <span>Anterior</span></button><div class="progress-area"><span id="chapterName">O nosso universo</span><div class="progress-track"><div class="progress-line" id="progressLine"></div></div><span id="pageCounter">01 / 12</span></div><button id="nextPage" class="nav-arrow" type="button"><span>Próxima</span> →</button></div>
+
+    <p class="reading-tip">No celular, deslize o dedo ou toque nas setas para virar cada folha <span>✦</span></p>
+    <p class="sound-feedback" id="soundFeedback" role="status" aria-live="polite"></p>
+  </main>
+  <footer class="site-footer"><span>BE & DU · NOSSO PEQUENO INFINITO</span><span>Feito para você, com amor de verdade.</span></footer>
+
+  <div class="modal-overlay" id="letterModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="letterHeading">
+    <div class="letter-modal"><button class="modal-close" id="closeLetter" type="button" aria-label="Fechar carta">✕</button><div class="letter-paper"><div class="letter-topline">UMA CARTA DO DU PARA SUA BE</div><div class="letter-decoration">✦ &nbsp; ✧ &nbsp; ✦</div><h2 id="letterHeading">Entre todas as estrelas,<br><em>eu escolheria a sua.</em></h2><div class="letter-text" id="letterContent"></div><div class="letter-bottom">COM TODO O AMOR QUE EU TENHO ♡</div><button class="save-letter" id="saveLetter" type="button">↓ Guardar esta carta</button></div></div>
+  </div>
+  <div class="modal-overlay" id="photoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Fotografia ampliada"><div class="lightbox-inner"><button class="modal-close" id="closePhoto" type="button" aria-label="Fechar fotografia">✕</button><img id="largePhoto" src="foto1.png" alt="Fotografia ampliada"><span id="photoCaption">Nossa lembrança ♡</span></div></div>
+  <div class="modal-overlay" id="helpModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Como usar o livro"><div class="help-inner"><button class="modal-close" id="closeHelp" type="button" aria-label="Fechar instruções">✕</button><div class="help-star">✧</div><h2>Uma página de cada vez.</h2><p>No celular, deslize o dedo para a esquerda ou para a direita. No computador, use as setas do teclado ou os botões abaixo do livro.</p><p>Toque nas fotografias para vê-las maiores. Nas páginas de Sunshine e Best Part, toque no botão para abrir o player oficial e depois aperte Play no Spotify. Quando encontrar o envelope, abra-o para ler a carta do Du.</p><button id="helpOkay" class="primary-button" type="button">Vamos começar ♡</button></div></div>
+
+  <!-- Spotify oficial: a trilha local pausa enquanto este player estiver aberto. -->
+  <div class="modal-overlay" id="spotifyModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="spotifyHeading">
+    <div class="spotify-modal-inner">
+      <button class="modal-close" id="closeSpotify" type="button" aria-label="Fechar música e voltar ao álbum">✕</button>
+      <div class="spotify-ornament">✦ &nbsp; ♡ &nbsp; ✦</div>
+      <p class="spotify-overline">UMA MÚSICA PARA O NOSSO UNIVERSO</p>
+      <h2 id="spotifyHeading">Ouvir no Spotify</h2>
+      <p class="spotify-help">A nossa trilha fez uma pausa. Toque no <strong>Play</strong> do Spotify para ouvir e, quando quiser voltar, feche esta janela.</p>
+      <div class="spotify-frame-shell">
+        <iframe id="spotifyIframe" title="Player oficial do Spotify" width="100%" height="152" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <a id="spotifyExternal" class="spotify-external" href="https://open.spotify.com" target="_blank" rel="noopener noreferrer">Abrir a música no aplicativo Spotify ↗</a>
+      <button id="returnFromSpotify" class="spotify-return" type="button">♡ Voltar ao álbum e à nossa trilha</button>
+      <p class="spotify-fine-print">A duração da reprodução depende do Spotify e do acesso disponível na conta.</p>
+    </div>
+  </div>
+</body>
+</html>
